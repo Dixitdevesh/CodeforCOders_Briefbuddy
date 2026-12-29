@@ -35,7 +35,7 @@ AI mode uses Google Gemini (server-side only, key never reaches the browser).
 
 1. Create a key at https://aistudio.google.com/apikey
 2. Copy `.env.example` to `.env` in the project root.
-3. Set `GEMINI_API_KEY=...` (optional: `GEMINI_MODEL`, default `gemini-2.5-flash`).
+3. Set `GEMINI_API_KEY=...` (optional: `GEMINI_MODEL`, default `gemini-3.5-flash-lite`).
 4. Restart `npm run dev` and press “Check server again” on the Settings page.
 
 Without a key, AI mode returns an honest `503 AI_NOT_CONFIGURED` error and nothing is faked.

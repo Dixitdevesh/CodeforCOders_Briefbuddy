@@ -14,7 +14,7 @@ export function isAiConfigured(): boolean {
 }
 
 export function modelName(): string {
-  return process.env.GEMINI_MODEL?.trim() || 'gemini-2.5-flash';
+  return process.env.GEMINI_MODEL?.trim() || 'gemini-3.5-flash-lite';
 }
 
 let client: GoogleGenAI | null = null;

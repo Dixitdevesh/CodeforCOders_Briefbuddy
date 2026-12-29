@@ -95,7 +95,7 @@ export function Settings() {
               </li>
               <li>
                 Set <code className="font-mono text-ivory">GEMINI_API_KEY=your_key_here</code>. Optional: set{' '}
-                <code className="font-mono text-ivory">GEMINI_MODEL</code> (default <code className="font-mono">gemini-2.5-flash</code>).
+                <code className="font-mono text-ivory">GEMINI_MODEL</code> (default <code className="font-mono">gemini-3.5-flash-lite</code>).
               </li>
               <li>Restart the server (<code className="font-mono text-ivory">npm run dev</code>) and press “Check server again”.</li>
             </ol>

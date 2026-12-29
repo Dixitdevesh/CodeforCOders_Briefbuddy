@@ -12,7 +12,7 @@ if (!process.env.VERCEL) {
     console.log(`BriefReady server listening on http://127.0.0.1:${port}`);
     console.log(
       process.env.GEMINI_API_KEY
-        ? `AI provider: Gemini (${process.env.GEMINI_MODEL || 'gemini-2.5-flash'})`
+        ? `AI provider: Gemini (${process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite'})`
         : 'AI provider: not configured (set GEMINI_API_KEY in .env). Demo mode is available.',
     );
   });
