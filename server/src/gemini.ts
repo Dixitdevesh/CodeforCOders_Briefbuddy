@@ -14,7 +14,10 @@ export function isAiConfigured(): boolean {
 }
 
 export function modelName(): string {
-  return process.env.GEMINI_MODEL?.trim() || 'gemini-3.5-flash-lite';
+  const configured = process.env.GEMINI_MODEL?.trim();
+  // Older deployments may still carry the retired model in their environment.
+  // Keep that stale value from taking the live AI path down.
+  return configured && configured !== 'gemini-2.5-flash' ? configured : 'gemini-3.5-flash-lite';
 }
 
 let client: GoogleGenAI | null = null;
