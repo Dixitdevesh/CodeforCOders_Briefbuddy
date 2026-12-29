@@ -313,3 +313,8 @@ export function createApp() {
 
   return app;
 }
+
+// Vercel's Express service loader discovers this module directly and expects
+// the default export to be the request handler.
+const app = createApp();
+export default app;
